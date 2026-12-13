@@ -1,0 +1,26 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'org.atlas.fieldlogger'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "org.atlas.fieldlogger"
+        minSdk 29          // Android 10: first version with 5G NR cell info APIs
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release { minifyEnabled false }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+// No external dependencies on purpose: the app uses only the Android framework.
